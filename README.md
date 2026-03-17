@@ -1,17 +1,6 @@
 # Automated Email Outreach System
 
-A portfolio-ready outreach automation tool that reads contacts from CSV, personalizes message templates, and previews or sends emails in bulk.
-
-## Why This Sells
-
-Businesses constantly need help with:
-
-- follow-up automation
-- outbound prospecting
-- recruiting outreach
-- customer communication workflows
-
-This project shows you can turn a repetitive manual process into a reusable, structured system.
+An outreach automation tool that reads contacts from CSV, personalizes message templates, and previews or sends emails in bulk.
 
 ## Features
 
@@ -56,11 +45,6 @@ python -m email_outreach.cli \
 
 - send log: [/Users/dasiamitchell/Desktop/ContraWork/AutomatedEmailOutreachSystem/sample_email_log.csv](/Users/dasiamitchell/Desktop/ContraWork/AutomatedEmailOutreachSystem/sample_email_log.csv)
 
-## Portfolio Positioning
-
-Use this project title:
-
-**Automated Email Outreach System**
 
 Short summary:
 
